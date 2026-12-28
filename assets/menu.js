@@ -180,7 +180,7 @@
       groups: [
         {
           items: [
-            { name: { it: 'Birre artigianali', en: 'Craft beer' }, price: 6, tags: ['gfAvailable'] }
+            { name: { it: 'Birre artigianali', en: 'Craft beer' }, price: 6 }
           ]
         },
         {
