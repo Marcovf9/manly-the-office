@@ -68,7 +68,7 @@ Bibite,Soft drinks,,,piatto,Molecola,Molecola,3,,,,,,,,bibite
 Bibite,Soft drinks,,,piatto,Molecola zero,Molecola zero,3,,,,,,,,bibite
 Bibite,Soft drinks,,,piatto,Ginger beer,Ginger beer,5,,,,,,,,bibite
 Bibite,Soft drinks,,,piatto,Kombucha,Kombucha,5,,,,,,,,bibite
-Bar,Drinks,,,piatto,Birre artigianali,Craft beer,6,,anche_senza_glutine,,,,,,bar
+Bar,Drinks,,,piatto,Birre artigianali,Craft beer,6,,,,,,,,bar
 Bar,Drinks,Vini (selezione),Wine (selection),piatto,"Vino rosso, bianco",Red or white wine,7,,,calice,by the glass,,,,bar
 Bar,Drinks,Vini (selezione),Wine (selection),piatto,Prosecco,Prosecco,5,,,flute,flute,,,,bar
 Bar,Drinks,Vini (selezione),Wine (selection),piatto,Bottiglia,Bottle,18,,,,,,,,bar
